@@ -1,8 +1,8 @@
 {
   "day": "2026-12-02",
-  "trades_opened": 2,
+  "trades_opened": 3,
   "halted": false,
   "halt_reason": "",
-  "flattened_eod": false,
+  "flattened_eod": true,
   "limits_hit": []
 }
