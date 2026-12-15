@@ -3,6 +3,6 @@
   "trades_opened": 1,
   "halted": false,
   "halt_reason": "",
-  "flattened_eod": false,
+  "flattened_eod": true,
   "limits_hit": []
 }
